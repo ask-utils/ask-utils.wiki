@@ -1,3 +1,6 @@
+
+[Getting Started](https://github.com/ask-utils/ask-utils/wiki/Getting-started)
+
 ## NPM
 https://www.npmjs.com/package/ask-utils
 
