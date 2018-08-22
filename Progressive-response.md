@@ -1,5 +1,6 @@
 ## What is a "Progressive Response" ?
-See Alexa blogs.
+> Your skill can send progressive responses to keep the user engaged while your skill prepares a full response to the user's request. A progressive response is interstitial SSML content (including text-to-speech and short audio) that Alexa plays while waiting for your full skill response.  
+> via: https://developer.amazon.com/docs/custom-skills/send-the-user-a-progressive-response.html
 
 
 ## Example
